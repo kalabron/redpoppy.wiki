@@ -1,5 +1,5 @@
 ###Versioning
-* MCVERSION-MAJORMOD.MAJORAPI.MINOR.PATCH
+* MCVERSION-MAJOR.MINOR.PATCH
 
 ###To prep for a release
 * Update mod version in REFERENCE class
