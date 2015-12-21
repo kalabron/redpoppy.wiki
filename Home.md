@@ -11,6 +11,6 @@ Downloads
 * Other (coming soon)
 
 Notes to myself
-* Release Process
+* [Release Process](/releaseprocess)
 * Roadmap
 
