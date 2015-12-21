@@ -1,5 +1,5 @@
 ###Alpha
-* 0.0.2.0 - 12/31/15 - Leather workers guild
+* 0.0.2.0 - 12/31/15 - Leathersmiths guild
 * 0.0.3.0 - 01/31/15 - Stone Masons guild
 * 0.0.4.0 - 02/29/15 - Tinkerers Guild
 * 0.0.5.0 - 03/31/15 - Alchemist Guild
