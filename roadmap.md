@@ -1,4 +1,4 @@
-##Alpha
+###Alpha
 * 0.0.2.0 - 12/31/15 - Leather workers guild
 * 0.0.3.0 - 01/31/15 - Stone Masons guild
 * 0.0.4.0 - 02/29/15 - Tinkerers Guild
@@ -10,5 +10,5 @@
 ###Beta
 * 0.0.9.0 - tbd - Initial Beta Release
 
-##Release
+###Release
 * 1.0.0.0 - tbd - Initial Production Release
