@@ -7,7 +7,7 @@
 * 0.0.7.0 - tbd - *secret guild #2*
 * 0.0.8.0 - tbd - Final Alpha / Beta prepping Release
 
-##Beta
+###Beta
 * 0.0.9.0 - tbd - Initial Beta Release
 
 ##Release
