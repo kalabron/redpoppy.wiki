@@ -1,16 +1,16 @@
-Welcome to the redpoppy wiki!
+##Welcome to the redpoppy wiki!
 
-About
+###About
 
 * [MIT License](https://github.com/kalabron/redpoppy/blob/master/LICENSE.md)
 * [Change Log] (https://github.com/kalabron/redpoppy/blob/master/changelog.txt)
 
-Downloads
+###Downloads
 * Github (coming soon)
 * Curse (coming soon)
 * Other (coming soon)
 
-Notes to myself
+###Notes to myself
 * [Release Process](/kalabron/redpoppy/wiki/releaseprocess)
 * [Roadmap](/kalabron/redpoppy/wiki/roadmap)
 
