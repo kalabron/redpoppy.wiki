@@ -12,5 +12,5 @@ Downloads
 
 Notes to myself
 * [Release Process](/kalabron/redpoppy/wiki/releaseprocess)
-* Roadmap
+* [Roadmap](/kalabron/redpoppy/wiki/roadmap)
 
