@@ -2,9 +2,9 @@ Welcome to the redpoppy wiki!
 
 About
 
-*[MIT License](https://github.com/kalabron/redpoppy/blob/master/LICENSE.md)
+* [MIT License](https://github.com/kalabron/redpoppy/blob/master/LICENSE.md)
 
-*[Change Log] (https://github.com/kalabron/redpoppy/blob/master/changelog.txt)
+* [Change Log] (https://github.com/kalabron/redpoppy/blob/master/changelog.txt)
 
 Downloads
 * Github (coming soon)
