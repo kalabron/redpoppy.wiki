@@ -1,6 +1,6 @@
 ###Alpha
 * 1.8-0.2.0 - 12/27/16 - Initial Leathersmiths guild
-* 1.8.9-0.3.0 - 01/31/16 - Initial Stonemasons guild
+* 1.8.9-0.3.0 - 01/31/16 - Initial Stonemasons guild, move to MC 1.8.9
 * 1.8.9-0.4.0 - 02/28/16 - Initial Tinkerers Guild
 * 1.8.9-0.5.0 - 03/27/16 - Initial Alchemist Guild
 * 1.8.9-0.6.0 - 04/24/16 - *secret guild #1*
